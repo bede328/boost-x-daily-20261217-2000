@@ -50,4 +50,4 @@ if (readBack !== canonical) {
   console.error('output read-back mismatch');
   process.exit(1);
 }
-console.log(`validated ${posts.length} post(s) from @${handle}`);
+console.log(`validated ${posts.length} distinct post(s) from @${handle}: ${[...seenIds].join(', ')}`);
